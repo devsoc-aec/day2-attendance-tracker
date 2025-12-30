@@ -34,8 +34,7 @@ Contributors are encouraged to improve and extend it.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/devsoc-aec/attendance-tracker.git
-cd attendance-tracker
+git clone https://github.com/devsoc-aec/day2-attendance-tracker.git
 ```
 
 ### 2. Install dependencies
